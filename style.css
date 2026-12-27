@@ -87,7 +87,7 @@ body {
 }
 
 footer {
-  margin-top: 24px;
+  margin-top: 34px;
   padding-top: 0;
 }
 
@@ -116,4 +116,29 @@ footer {
   .separator {
     width: 86%;
   }
+}
+.footer-links {
+  margin-top: 24px;
+  padding-top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.footer-links a {
+  color: var(--vestigo-muted);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: var(--vestigo-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-divider {
+  color: var(--vestigo-muted);
 }

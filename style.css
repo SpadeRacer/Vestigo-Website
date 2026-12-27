@@ -87,8 +87,8 @@ body {
 }
 
 footer {
-  margin-top: auto;
-  padding-top: 48px;
+  margin-top: 24px;
+  padding-top: 0;
 }
 
 .privacy-link {
